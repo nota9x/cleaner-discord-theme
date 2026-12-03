@@ -1,0 +1,47 @@
+/* Vencord panel layout and window controls by nota9x. */
+.visual-refresh section.panels_pog62O .container_g6VwXp {
+    padding: var(--space-xxs);
+    gap: var(--space-4);
+
+    > .buttons_g6VwXp {
+        gap: 0 !important;
+    }
+
+    > :is([class^="avatarWrapper_"], [class*=" avatarWrapper_"]) {
+        min-width: 32px !important;
+
+        > .avatar_g6VwXp {
+            scale: 0.9;
+        }
+    }
+}
+
+.vc-betterFolders-sidebar ~ section.panels_pog62O {
+    left: calc(var(--custom-guild-list-width) * 2 + var(--space-xs));
+    width: calc(100% - var(--custom-guild-list-width) * 2 - var(--space-xs) * 2) !important;
+}
+
+.visual-refresh div.winButtons_3zSH5d {
+    align-self: stretch;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+
+    > .winButton_3zSH5d {
+        align-self: stretch;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-app-region: no-drag;
+    }
+
+    &.winButtonsWithDivider_3zSH5d::before {
+        align-self: center !important;
+        height: 16px !important;
+        background-color: #1d1d1f !important;
+    }
+}

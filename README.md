@@ -2,17 +2,34 @@
 A Discord theme to make the desktop UI look way cleaner
 
 ## Installation
-Install [Vencord](https://github.com/Vendicated/Vencord) or another Discord client mod that allows you to install themes or change CSS.
-<br>
-Paste the following in your QuickCSS editor:
-```
-@import url("https://epos05.github.io/cleaner-discord-theme/theme.css");
+
+In [Vencord](https://github.com/Vendicated/Vencord), open **Themes → Online Themes**
+and add this URL:
+
+```text
+https://cdn.jsdelivr.net/gh/nota9x/cleaner-discord-theme@main/theme.css
 ```
 
+For QuickCSS, put this line before your other CSS:
+
+```css
+@import url("https://cdn.jsdelivr.net/gh/nota9x/cleaner-discord-theme@main/theme.css");
+```
+
+You can also download [theme.css](theme.css) and load it under **Local Themes**.
+
+## Updating the fork
+
+The scheduled **Sync Upstream** workflow merges upstream history and rebuilds
+`theme.css` and this README from the same upstream revision. Edit `fork.css` for
+fork styles and `update.py` for build or installation changes.
+To rebuild locally, pass the upstream revision to `python update.py upstream/main`.
+
 ## License
+
 This project is licensed under GPL-2.0. While most CSS snippets included are released under CC0 and may be used freely on their own, certain portions of the CSS file are covered by GPL-2.0, which requires the project as a whole to adopt that license.
 <br><br>
-The GPL-2.0-licensed CSS code is included verbatim, without any modifications. As required by the GPL-2.0, the full license text is available in the LICENSE file, and the original copyright notices have been retained. For details on individual snippet licenses, refer to the credits section or the inline comments within the code.
+The GPL-2.0-licensed CSS code is included with CSS compatibility fixes. As required by the GPL-2.0, the full license text is available in the LICENSE file, and the original copyright notices have been retained. For details on individual snippet licenses, refer to the credits section or the inline comments within the code.
 
 ## Credits
 Made possible by many developers credited below:
@@ -21,21 +38,19 @@ Made possible by many developers credited below:
 - [Remove nitro gift button](https://github.com/EPOS05/cleaner-discord-theme) - By EPOS05
 - [Remove gap on top of server list](https://github.com/EPOS05/cleaner-discord-theme) - By EPOS05
 - [Move profile buttons back to the top right](https://github.com/EPOS05/cleaner-discord-theme) - By EPOS05
+- [Compact search field](https://github.com/EPOS05/cleaner-discord-theme) - By EPOS05
 - [Compact Title Bar](https://github.com/G0d0fninjas/visual-refresh-compact-title-bar) - By G0d0fninjas
-- [Compact search field](https://github.com/amozeo/discord-css-snippets) - By Wroclaw
-- [Compact Title Bar - overlap fixes (also removes help)](https://github.com/EPOS05/cleaner-discord-theme) - By EPOS05
 - [Don't Cover Server List With Panel](https://discord.com/channels/1015060230222131221/1028106818368589824/1354331484831354952) - By obsidianninja11
 - [Page Swapper Refresh](https://github.com/davart154/Themes) - By davart154
 - [Icon Consistency](https://github.com/davart154/Themes) - By davart154
 - [Context Icons](https://github.com/davart154/Themes) - By davart154
-- [brings back the round server icons](https://discord.com/channels/1015060230222131221/1028106818368589824/1354441271090876609) - By ukriu
 - [Fuck Activity Status](https://discord.com/channels/1015060230222131221/1028106818368589824/1354411094764163196) - By lusaffi
 - [Collapse Icon Position Fix](https://discord.com/channels/1015060230222131221/1028106818368589824/1362945175957012612) - By sakgoyal
 - [User & Activity Panels Redesign](https://github.com/yiruzu/vencord-snippets) - By yiruzu
 - [Mention-Replying Gradient Highlight Colors](https://github.com/BurningStoneDiscord/DiscordHighlightGradient) - By BurningStone
-- [More compact buttons](https://github.com/Krammeth/css-snippets) - By Krammeth
+- [CompactTabs](https://github.com/Krammeth/css-snippets) - By Krammeth
 - [Prettified & Expanded (edited) Message Timestamp](https://codeberg.org/flak/css1) - By flak
+- [Cleaner Discord Theme - Various Fixes](https://github.com/EPOS05/cleaner-discord-theme) - By EPOS05
 
 ### Licensed under GPL-2.0
 - [SettingsModal](https://github.com/mwittrien/BetterDiscordAddons/tree/master/Themes/SettingsModal) - By DevilBro
-
